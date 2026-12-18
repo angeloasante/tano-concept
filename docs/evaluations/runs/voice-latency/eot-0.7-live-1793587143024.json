@@ -1,0 +1,182 @@
+{
+  "variant": "tuned",
+  "label": "eot-0.7-live",
+  "at": "2026-11-02T02:39:03.022Z",
+  "callId": "6d28c825-48ab-4f41-bdc3-0aab51414be5",
+  "gapsMs": [
+    1427,
+    2100,
+    1900,
+    1019,
+    1665
+  ],
+  "talkedOver": 0,
+  "medianMs": 1665,
+  "worstMs": 2100,
+  "vapi": {
+    "turnAverage": 1624.8,
+    "transcriber": 816.6,
+    "endpointing": 0,
+    "model": 661.6,
+    "voice": 128,
+    "turns": [
+      {
+        "modelLatency": 764,
+        "voiceLatency": 202,
+        "transcriberLatency": 421,
+        "endpointingLatency": 0,
+        "turnLatency": 1394
+      },
+      {
+        "modelLatency": 664,
+        "voiceLatency": 97,
+        "transcriberLatency": 1810,
+        "endpointingLatency": 0,
+        "turnLatency": 2571
+      },
+      {
+        "modelLatency": 615,
+        "voiceLatency": 97,
+        "transcriberLatency": 799,
+        "endpointingLatency": 0,
+        "turnLatency": 1531
+      },
+      {
+        "modelLatency": 574,
+        "voiceLatency": 96,
+        "transcriberLatency": 185,
+        "endpointingLatency": 0,
+        "turnLatency": 874
+      },
+      {
+        "modelLatency": 691,
+        "voiceLatency": 148,
+        "transcriberLatency": 868,
+        "endpointingLatency": 0,
+        "turnLatency": 1754
+      }
+    ]
+  },
+  "cost": 0.2217,
+  "endedReason": "silence-timed-out",
+  "server": {
+    "turns": [
+      {
+        "said": "We can offer three hundred and fifty pounds for the two reels, covering the whole deal.",
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 0,
+        "blocked": null,
+        "dropped": 0,
+        "offerGBP": 350,
+        "reserveMs": 18,
+        "firstTokenMs": 390,
+        "firstClauseMs": 474
+      },
+      {
+        "said": "I can go to four hundred and fifty pounds for the two reels.",
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 1,
+        "blocked": null,
+        "dropped": 0,
+        "offerGBP": 450,
+        "reserveMs": 16,
+        "firstTokenMs": 294,
+        "firstClauseMs": 374
+      },
+      {
+        "said": "The meal kit is delivered in the week of the fourth of January.",
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 3,
+        "blocked": null,
+        "dropped": 0,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 314,
+        "firstClauseMs": 330
+      },
+      {
+        "said": "Yes, four hundred and fifty pounds works for the two reels.",
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 0,
+        "blocked": null,
+        "dropped": 0,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 263,
+        "firstClauseMs": 287
+      },
+      {
+        "said": "Thanks, Dan. I'll send a recap by email. Bye for now.",
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 0,
+        "blocked": null,
+        "dropped": 0,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 278,
+        "firstClauseMs": 407
+      }
+    ],
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "Hi, Dan. It's Charlie. FreshBox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?"
+      },
+      {
+        "role": "creator",
+        "text": "Yes. Now is fine. And what would you pay for two reels?"
+      },
+      {
+        "role": "agent",
+        "text": "We can offer three hundred and fifty pounds for the two reels, covering the whole deal."
+      },
+      {
+        "role": "creator",
+        "text": "That is too low for me because I usually get eight hundred pounds."
+      },
+      {
+        "role": "agent",
+        "text": "I can go to four hundred and fifty pounds for the two reels."
+      },
+      {
+        "role": "creator",
+        "text": "Okay. And when would the product kit arrive?"
+      },
+      {
+        "role": "agent",
+        "text": "The meal kit is delivered in the week of the fourth of January."
+      },
+      {
+        "role": "creator",
+        "text": "Could you do four hundred and fifty?"
+      },
+      {
+        "role": "agent",
+        "text": "Yes, four hundred and fifty pounds works for the two reels."
+      },
+      {
+        "role": "creator",
+        "text": "Okay. That is all from me. Thanks."
+      },
+      {
+        "role": "agent",
+        "text": "Thanks, Dan. I'll send a recap by email. Bye for now."
+      }
+    ],
+    "status": "ended",
+    "ended_reason": "silence-timed-out"
+  },
+  "transcript": [
+    "bot: Hi, Dan. It's Charlie. FreshBox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?",
+    "user: Yes. Now is fine. And what would you pay for two reels?",
+    "bot: We can offer three hundred and fifty pounds for the two reels covering the whole deal.",
+    "user: That is too low for me because I usually get eight hundred pounds.",
+    "bot: I can go to four hundred and fifty pounds for the two reels.",
+    "user: Okay. And when would the product kit arrive?",
+    "bot: The meal kit is delivered in the week of the fourth of January.",
+    "user: Could you do four hundred and fifty?",
+    "bot: Yes, four hundred and fifty pounds works for the two reels.",
+    "user: Okay. That is all from me. Thanks.",
+    "bot: Thanks, Dan. I'll send a recap by email by for now."
+  ]
+}

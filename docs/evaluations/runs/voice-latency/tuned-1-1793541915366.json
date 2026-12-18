@@ -1,0 +1,63 @@
+{
+  "variant": "tuned",
+  "label": "tuned-1",
+  "at": "2026-11-01T14:05:15.362Z",
+  "callId": "e13e75bd-a682-4a55-b7b4-4a400a0a9044",
+  "gapsMs": [
+    2980,
+    null,
+    null
+  ],
+  "medianMs": 2980,
+  "worstMs": 2980,
+  "vapi": {
+    "turnAverage": 2901,
+    "transcriber": 670,
+    "endpointing": 0,
+    "model": 2007,
+    "voice": 199,
+    "turns": [
+      {
+        "modelLatency": 2007,
+        "voiceLatency": 199,
+        "transcriberLatency": 670,
+        "endpointingLatency": 0,
+        "turnLatency": 2901
+      }
+    ]
+  },
+  "cost": 0.0734,
+  "endedReason": "silence-timed-out",
+  "server": {
+    "turns": [
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "blocked": null,
+        "offerGBP": 350,
+        "firstTokenMs": 437,
+        "firstClauseMs": 1801
+      }
+    ],
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "Hi, Dan. It's Charlie, FreshBox's AI partnerships assistant, following up on your email. This call is recorded and transcribed. Is now still a good time?"
+      },
+      {
+        "role": "creator",
+        "text": "Hi. Yes. Now is fine. What would you pay for two reels?"
+      },
+      {
+        "role": "agent",
+        "text": "We can offer three hundred fifty pounds for the two reels that covers the whole deal, with the brand able to reshare them on its own organic channels for thirty days."
+      }
+    ],
+    "status": "ended",
+    "ended_reason": "silence-timed-out"
+  },
+  "transcript": [
+    "bot: Hi, Dan. It's Charlie, FreshBox's AI partnerships assistant, following up on your email. This call is recorded and transcribed. Is now still a good time?",
+    "user: Hi. Yes. Now is fine. What would you pay for two reels?",
+    "bot: We can offer three hundred fifty pounds for the two reels that covers the whole deal, with the brand able to reshare them on its own organic channels for thirty days."
+  ]
+}

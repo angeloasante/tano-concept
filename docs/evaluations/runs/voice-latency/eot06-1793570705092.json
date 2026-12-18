@@ -1,0 +1,145 @@
+{
+  "variant": "eot-0.6",
+  "label": "eot06",
+  "at": "2026-11-01T22:05:05.075Z",
+  "callId": "370531b9-b212-4a67-a27f-1d859aacf293",
+  "gapsMs": [
+    958,
+    1027,
+    3504,
+    null
+  ],
+  "talkedOver": 0,
+  "medianMs": 1027,
+  "worstMs": 3504,
+  "vapi": {
+    "turnAverage": 1037.5,
+    "transcriber": 367.5,
+    "endpointing": 40.5,
+    "model": 409.25,
+    "voice": 187.25,
+    "turns": [
+      {
+        "modelLatency": 679,
+        "voiceLatency": 99,
+        "transcriberLatency": 116,
+        "endpointingLatency": 0,
+        "turnLatency": 933
+      },
+      {
+        "modelLatency": 405,
+        "voiceLatency": 302,
+        "transcriberLatency": 816,
+        "endpointingLatency": 0,
+        "turnLatency": 1572
+      },
+      {
+        "modelLatency": 353,
+        "voiceLatency": 193,
+        "transcriberLatency": 54,
+        "endpointingLatency": 162,
+        "turnLatency": 763
+      },
+      {
+        "modelLatency": 200,
+        "voiceLatency": 155,
+        "transcriberLatency": 484,
+        "endpointingLatency": 0,
+        "turnLatency": 882
+      }
+    ]
+  },
+  "cost": 0.1664,
+  "endedReason": "silence-timed-out",
+  "server": {
+    "turns": [
+      {
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": 350,
+        "reserveMs": 140,
+        "firstTokenMs": 369,
+        "firstClauseMs": 525
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": 450,
+        "reserveMs": 153,
+        "firstTokenMs": 249,
+        "firstClauseMs": 249
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 160,
+        "firstClauseMs": 196
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 151,
+        "firstClauseMs": 151
+      }
+    ],
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "Hi, Dan. It's Charlie, Freshbox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?"
+      },
+      {
+        "role": "creator",
+        "text": "Yes. Now is fine. And what would you pay for two reels?"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks, Dan. For the two reels, we can offer three hundred and fifty pounds for the whole deal."
+      },
+      {
+        "role": "creator",
+        "text": "That is too low for me because I usually get eight hundred pounds."
+      },
+      {
+        "role": "agent",
+        "text": "I understand, Dan. I can go to four hundred and fifty pounds for the two reels, and that's for the whole deal."
+      },
+      {
+        "role": "creator",
+        "text": "Okay. And when"
+      },
+      {
+        "role": "agent",
+        "text": "Payment goes to our payments partner within thirty --"
+      },
+      {
+        "role": "creator",
+        "text": "Would the product hit arrive"
+      },
+      {
+        "role": "agent",
+        "text": "The meal kit is delivered in the week of January fourth, and the reels need to go live by January twenty fifth."
+      }
+    ],
+    "status": "ended",
+    "ended_reason": "silence-timed-out"
+  },
+  "transcript": [
+    "bot: Hi, Dan. It's Charlie, Freshbox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?",
+    "user: Yes. Now is fine. And what would you pay for two reels?",
+    "bot: Thanks, Dan. For the two reels, we can offer three hundred and fifty pounds for the whole deal.",
+    "user: That is too low for me because I usually get eight hundred pounds.",
+    "bot: I understand, Dan. I can go to four hundred and fifty pounds for the two reels, and that's for the whole deal.",
+    "user: Okay. And when",
+    "bot: Payment goes to our payments partner within thirty --",
+    "user: Would the product hit arrive",
+    "bot: The meal kit is delivered in the week of January fourth, and the reels need to go live by January twenty fifth."
+  ]
+}

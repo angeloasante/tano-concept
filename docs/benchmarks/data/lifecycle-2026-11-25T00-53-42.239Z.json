@@ -1,0 +1,172 @@
+{
+  "summary": {
+    "days": 20,
+    "creators": 13,
+    "emailsSent": 26,
+    "callsPlaced": 3,
+    "actionsDone": 25,
+    "actionsCancelled": 0,
+    "ambassadorProposals": 0,
+    "ambassadorOffersSent": 0,
+    "rulesBroken": 0,
+    "seconds": 104
+  },
+  "failures": [],
+  "perCreator": [
+    {
+      "creator": "star1",
+      "persona": "star",
+      "emails": 2,
+      "calls": 1,
+      "done": [
+        "post_live",
+        "trending"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "star2",
+      "persona": "star",
+      "emails": 3,
+      "calls": 1,
+      "done": [
+        "post_live",
+        "tier_up",
+        "tier_up (email after missed call)",
+        "trending"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "star3",
+      "persona": "star",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "post_live",
+        "trending"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "steady1",
+      "persona": "steady",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "post_live",
+        "tier_up"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "steady2",
+      "persona": "steady",
+      "emails": 1,
+      "calls": 0,
+      "done": [
+        "post_live"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "steady3",
+      "persona": "steady",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "post_live",
+        "tier_up"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "ghost1",
+      "persona": "ghost",
+      "emails": 1,
+      "calls": 0,
+      "done": [
+        "follow_up"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "ghost2",
+      "persona": "ghost",
+      "emails": 1,
+      "calls": 1,
+      "done": [
+        "follow_up",
+        "follow_up (email after missed call)"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "optout",
+      "persona": "opt_out",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "post_live"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "late",
+      "persona": "late",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "deadline_reminder",
+        "post_live"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "replier",
+      "persona": "replier",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "follow_up"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "nocalls",
+      "persona": "no_calls",
+      "emails": 4,
+      "calls": 0,
+      "done": [
+        "post_live",
+        "trending",
+        "tier_up"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "veteran",
+      "persona": "veteran",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "tier_up",
+        "post_live"
+      ],
+      "cancelled": [],
+      "tier": 2
+    }
+  ]
+}

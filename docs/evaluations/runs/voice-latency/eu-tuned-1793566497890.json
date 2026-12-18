@@ -1,0 +1,206 @@
+{
+  "variant": "tuned",
+  "label": "eu-tuned",
+  "at": "2026-11-01T20:54:57.881Z",
+  "callId": "8c916225-cacf-458b-a27e-dd3d104e9b4e",
+  "gapsMs": [
+    2133,
+    2055,
+    1813,
+    2598,
+    null
+  ],
+  "medianMs": 2133,
+  "worstMs": 2598,
+  "vapi": {
+    "turnAverage": 2100.83,
+    "transcriber": 634.67,
+    "endpointing": 173.67,
+    "model": 1087.17,
+    "voice": 181.67,
+    "turns": [
+      {
+        "modelLatency": 1349,
+        "voiceLatency": 150,
+        "transcriberLatency": 634,
+        "endpointingLatency": 0,
+        "turnLatency": 2158
+      },
+      {
+        "modelLatency": 821,
+        "voiceLatency": 316,
+        "transcriberLatency": 0,
+        "endpointingLatency": 1042,
+        "turnLatency": 2228
+      },
+      {
+        "modelLatency": 984,
+        "voiceLatency": 221,
+        "transcriberLatency": 554,
+        "endpointingLatency": 0,
+        "turnLatency": 1761
+      },
+      {
+        "modelLatency": 1763,
+        "voiceLatency": 139,
+        "transcriberLatency": 436,
+        "endpointingLatency": 0,
+        "turnLatency": 2374
+      },
+      {
+        "modelLatency": 883,
+        "voiceLatency": 148,
+        "transcriberLatency": 1070,
+        "endpointingLatency": 0,
+        "turnLatency": 2114
+      },
+      {
+        "modelLatency": 723,
+        "voiceLatency": 116,
+        "transcriberLatency": 1114,
+        "endpointingLatency": 0,
+        "turnLatency": 1970
+      }
+    ]
+  },
+  "cost": 0.2036,
+  "endedReason": "assistant-said-end-call-phrase",
+  "server": {
+    "turns": [
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": 350,
+        "reserveMs": 19,
+        "firstTokenMs": 554,
+        "firstClauseMs": 774
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": 450,
+        "reserveMs": 16,
+        "firstTokenMs": 284,
+        "firstClauseMs": 392
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 305,
+        "firstClauseMs": 350
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@fireworks",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 1229,
+        "firstClauseMs": 1333
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 263,
+        "firstClauseMs": null
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 391,
+        "firstClauseMs": 441
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 273,
+        "firstClauseMs": 389
+      }
+    ],
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "Hi, Dan. It's Charlie. FreshBox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?"
+      },
+      {
+        "role": "creator",
+        "text": "Hi. Yes. Now is fine. What would you pay for two reels?"
+      },
+      {
+        "role": "agent",
+        "text": "We can offer three hundred and fifty pounds for the two reels that covers the whole deal with payment through our payments partner within thirty days of the final reel going live."
+      },
+      {
+        "role": "creator",
+        "text": "That is too low for me! I usually get eight hundred pounds."
+      },
+      {
+        "role": "agent",
+        "text": "I understand, but I can go to four hundred and fifty pounds for the two reels, which is the whole fee."
+      },
+      {
+        "role": "creator",
+        "text": "Okay. And when would the product get arrive?"
+      },
+      {
+        "role": "agent",
+        "text": "The meal kit is delivered in the week of January fourth, and the reels need to go live by January twenty fifth."
+      },
+      {
+        "role": "creator",
+        "text": "Could you do four hundred and fifty?"
+      },
+      {
+        "role": "agent",
+        "text": "Yes, four hundred and fifty pounds works for the two reels."
+      },
+      {
+        "role": "creator",
+        "text": "Okay. That is all. From me."
+      },
+      {
+        "role": "agent",
+        "text": "Lovely. I'll send a recap by"
+      },
+      {
+        "role": "creator",
+        "text": "Bang!"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks, Dan. I'll send a recap by email, and Kieran can pick up anything else. Bye for now."
+      }
+    ],
+    "status": "ended",
+    "ended_reason": "assistant-said-end-call-phrase"
+  },
+  "transcript": [
+    "bot: Hi, Dan. It's Charlie. FreshBox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?",
+    "user: Hi. Yes. Now is fine. What would you pay for two reels?",
+    "bot: We can offer three hundred and fifty pounds for the two reels that covers the whole deal with payment through our payments partner within thirty days of the final reel going live.",
+    "user: That is too low for me! I usually get eight hundred pounds.",
+    "bot: I understand, but I can go to four hundred and fifty pounds for the two reels, which is the whole fee.",
+    "user: Okay. And when would the product get arrive?",
+    "bot: The meal kit is delivered in the week of January fourth, and the reels need to go live by January twenty fifth.",
+    "user: Could you do four hundred and fifty?",
+    "bot: Yes, four hundred and fifty pounds works for the two reels.",
+    "user: Okay. That is all. From me.",
+    "bot: Lovely. I'll send a recap by",
+    "user: Bang!",
+    "bot: Thanks, Dan. I'll send a recap by email, and Kieran can pick up anything else. Bye for now."
+  ]
+}

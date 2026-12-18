@@ -1,0 +1,25 @@
+{
+  "variant": "tuned",
+  "label": "useast-tuned",
+  "at": "2026-11-01T21:00:38.266Z",
+  "callId": "fafcb8f7-2b33-4507-8488-85bb07a61384",
+  "gapsMs": [
+    -3790,
+    -3439,
+    -2711,
+    -1177,
+    5006
+  ],
+  "medianMs": -2711,
+  "worstMs": 5006,
+  "vapi": null,
+  "cost": 0,
+  "endedReason": null,
+  "server": {
+    "turns": null,
+    "transcript": null,
+    "status": "live",
+    "ended_reason": null
+  },
+  "transcript": []
+}

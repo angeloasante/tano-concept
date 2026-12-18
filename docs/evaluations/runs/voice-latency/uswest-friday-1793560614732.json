@@ -1,0 +1,171 @@
+{
+  "variant": "friday",
+  "label": "uswest-friday",
+  "at": "2026-11-01T19:16:54.728Z",
+  "callId": "bc32d265-bcc1-41b2-9a79-927a25ca7fea",
+  "gapsMs": [
+    2362,
+    6012,
+    3081,
+    2206,
+    2826
+  ],
+  "medianMs": 2826,
+  "worstMs": 6012,
+  "vapi": {
+    "turnAverage": 3289,
+    "transcriber": 149.6,
+    "endpointing": 2154.6,
+    "model": 770.8,
+    "voice": 191.4,
+    "turns": [
+      {
+        "modelLatency": 898,
+        "voiceLatency": 149,
+        "transcriberLatency": 166,
+        "endpointingLatency": 1205,
+        "turnLatency": 2434
+      },
+      {
+        "modelLatency": 450,
+        "voiceLatency": 317,
+        "transcriberLatency": 0,
+        "endpointingLatency": 5292,
+        "turnLatency": 6089
+      },
+      {
+        "modelLatency": 1483,
+        "voiceLatency": 179,
+        "transcriberLatency": 147,
+        "endpointingLatency": 829,
+        "turnLatency": 2650
+      },
+      {
+        "modelLatency": 436,
+        "voiceLatency": 151,
+        "transcriberLatency": 0,
+        "endpointingLatency": 1623,
+        "turnLatency": 2229
+      },
+      {
+        "modelLatency": 587,
+        "voiceLatency": 161,
+        "transcriberLatency": 435,
+        "endpointingLatency": 1824,
+        "turnLatency": 3043
+      }
+    ]
+  },
+  "cost": 0.2107,
+  "endedReason": "assistant-said-end-call-phrase",
+  "server": {
+    "turns": [
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": 350,
+        "reserveMs": 153,
+        "firstTokenMs": 541,
+        "firstClauseMs": 710
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": 450,
+        "reserveMs": 177,
+        "firstTokenMs": 241,
+        "firstClauseMs": 267
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 268,
+        "firstClauseMs": 1303
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 203,
+        "firstClauseMs": 255
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 336,
+        "firstClauseMs": 410
+      }
+    ],
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "Hi, Dan. It's Charlie, Freshbox's AI partnerships assistant, following up on your email. This call is recorded and transcribed. Is now still a good time?"
+      },
+      {
+        "role": "creator",
+        "text": "Hi. Yes. Now is fine. What would you pay for 2 reels?"
+      },
+      {
+        "role": "agent",
+        "text": "Thanks, Dan. For the 2 reels, we can offer 350 pounds for the whole deal."
+      },
+      {
+        "role": "creator",
+        "text": "That is too low for me. I usually get 800 pounds."
+      },
+      {
+        "role": "agent",
+        "text": "I understand, Dan. I can go to 450 pounds for the whole deal."
+      },
+      {
+        "role": "creator",
+        "text": "Okay. And when would the product kit arrive?"
+      },
+      {
+        "role": "agent",
+        "text": "The meal kit is delivered in the week of January fourth and the reels need to go live by January 20 fifth"
+      },
+      {
+        "role": "creator",
+        "text": "Could you do 450?"
+      },
+      {
+        "role": "agent",
+        "text": "Yes. 450 pounds works for the whole deal."
+      },
+      {
+        "role": "creator",
+        "text": "Okay. That is all from me. Thanks."
+      },
+      {
+        "role": "agent",
+        "text": "Great. Thanks, Dan. I'll send a recap by email. Bye for now."
+      }
+    ],
+    "status": "ended",
+    "ended_reason": "assistant-said-end-call-phrase"
+  },
+  "transcript": [
+    "bot: Hi, Dan. It's Charlie, Freshbox's AI partnerships assistant, following up on your email. This call is recorded and transcribed. Is now still a good time?",
+    "user: Hi. Yes. Now is fine. What would you pay for 2 reels?",
+    "bot: Thanks, Dan. For the 2 reels, we can offer 350 pounds for the whole deal.",
+    "user: That is too low for me. I usually get 800 pounds.",
+    "bot: I understand, Dan. I can go to 450 pounds for the whole deal.",
+    "user: Okay. And when would the product kit arrive?",
+    "bot: The meal kit is delivered in the week of January fourth and the reels need to go live by January 20 fifth",
+    "user: Could you do 450?",
+    "bot: Yes. 450 pounds works for the whole deal.",
+    "user: Okay. That is all from me. Thanks.",
+    "bot: Great. Thanks, Dan. I'll send a recap by email. Bye for now."
+  ]
+}

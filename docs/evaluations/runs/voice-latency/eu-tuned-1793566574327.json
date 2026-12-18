@@ -1,0 +1,153 @@
+{
+  "variant": "tuned",
+  "label": "eu-tuned",
+  "at": "2026-11-01T20:56:14.324Z",
+  "callId": "8e236e60-955f-49d4-a133-6df6dbea0bfe",
+  "gapsMs": [
+    -2312,
+    -3993,
+    -2881,
+    1576,
+    null
+  ],
+  "medianMs": -2312,
+  "worstMs": 1576,
+  "vapi": {
+    "turnAverage": 3946.75,
+    "transcriber": 2222.5,
+    "endpointing": 255.75,
+    "model": 1264.25,
+    "voice": 188,
+    "turns": [
+      {
+        "modelLatency": 951,
+        "voiceLatency": 241,
+        "transcriberLatency": 2083,
+        "endpointingLatency": 723,
+        "turnLatency": 4032
+      },
+      {
+        "modelLatency": 1208,
+        "voiceLatency": 231,
+        "transcriberLatency": 2601,
+        "endpointingLatency": 1,
+        "turnLatency": 4043
+      },
+      {
+        "modelLatency": 1926,
+        "voiceLatency": 125,
+        "transcriberLatency": 2680,
+        "endpointingLatency": 0,
+        "turnLatency": 4756
+      },
+      {
+        "modelLatency": 972,
+        "voiceLatency": 155,
+        "transcriberLatency": 1526,
+        "endpointingLatency": 299,
+        "turnLatency": 2956
+      }
+    ]
+  },
+  "cost": 0.0737,
+  "endedReason": "assistant-said-end-call-phrase",
+  "server": {
+    "turns": [
+      {
+        "model": null,
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": null,
+        "firstClauseMs": null
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": "OVER_BUDGET",
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 308,
+        "firstClauseMs": 492
+      },
+      {
+        "model": null,
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": null,
+        "firstClauseMs": null
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": 350,
+        "reserveMs": 15,
+        "firstTokenMs": 461,
+        "firstClauseMs": 625
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@fireworks",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 1228,
+        "firstClauseMs": 1495
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@baseten",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": null,
+        "reserveMs": 0,
+        "firstTokenMs": 291,
+        "firstClauseMs": 542
+      }
+    ],
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "Hi, Dan. It's Charlie. FreshBox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?"
+      },
+      {
+        "role": "creator",
+        "text": "That is too low for Tell me, are you Usually get eight hundred pounds. Okay. And when would the product It arrived. Could you do four hundred and fifty?"
+      },
+      {
+        "role": "agent",
+        "text": "I am"
+      },
+      {
+        "role": "agent",
+        "text": "I can offer three hundred and fifty pounds for the two reels, and the meal kit is delivered in the week of January fourth. Would you like"
+      },
+      {
+        "role": "creator",
+        "text": "Okay. That is all from me."
+      },
+      {
+        "role": "agent",
+        "text": "Thanks, Dan. I'll send a recap by email, and Kieran can pick up the usage right -- I'll send a recap by email. Bye for now."
+      },
+      {
+        "role": "creator",
+        "text": "Bang."
+      }
+    ],
+    "status": "ended",
+    "ended_reason": "assistant-said-end-call-phrase"
+  },
+  "transcript": [
+    "bot: Hi, Dan. It's Charlie. FreshBox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?",
+    "user: That is too low for Tell me, are you Usually get eight hundred pounds. Okay. And when would the product It arrived. Could you do four hundred and fifty?",
+    "bot: I am",
+    "bot: I can offer three hundred and fifty pounds for the two reels, and the meal kit is delivered in the week of January fourth. Would you like",
+    "user: Okay. That is all from me.",
+    "bot: Thanks, Dan. I'll send a recap by email, and Kieran can pick up the usage right -- I'll send a recap by email. Bye for now.",
+    "user: Bang."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "summary": {
+    "days": 90,
+    "creators": 13,
+    "emailsSent": 56,
+    "callsPlaced": 7,
+    "actionsDone": 56,
+    "actionsCancelled": 1,
+    "ambassadorProposals": 1,
+    "ambassadorOffersSent": 0,
+    "rulesBroken": 0,
+    "seconds": 245
+  },
+  "failures": [],
+  "perCreator": [
+    {
+      "creator": "star1",
+      "persona": "star",
+      "emails": 5,
+      "calls": 2,
+      "done": [
+        "post_live",
+        "trending",
+        "rebook",
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "star2",
+      "persona": "star",
+      "emails": 6,
+      "calls": 2,
+      "done": [
+        "post_live",
+        "tier_up",
+        "tier_up (email after missed call)",
+        "trending",
+        "rebook",
+        "follow_up",
+        "follow_up (email after missed call)",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "star3",
+      "persona": "star",
+      "emails": 5,
+      "calls": 0,
+      "done": [
+        "post_live",
+        "trending",
+        "rebook",
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "steady1",
+      "persona": "steady",
+      "emails": 5,
+      "calls": 0,
+      "done": [
+        "post_live",
+        "tier_up",
+        "rebook",
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "steady2",
+      "persona": "steady",
+      "emails": 5,
+      "calls": 2,
+      "done": [
+        "post_live",
+        "tier_up",
+        "rebook",
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "steady3",
+      "persona": "steady",
+      "emails": 5,
+      "calls": 0,
+      "done": [
+        "post_live",
+        "tier_up",
+        "rebook",
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "ghost1",
+      "persona": "ghost",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "ghost2",
+      "persona": "ghost",
+      "emails": 2,
+      "calls": 1,
+      "done": [
+        "follow_up",
+        "follow_up (email after missed call)",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "optout",
+      "persona": "opt_out",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "post_live"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "late",
+      "persona": "late",
+      "emails": 5,
+      "calls": 0,
+      "done": [
+        "deadline_reminder",
+        "post_live",
+        "rebook",
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 1
+    },
+    {
+      "creator": "replier",
+      "persona": "replier",
+      "emails": 2,
+      "calls": 0,
+      "done": [
+        "follow_up"
+      ],
+      "cancelled": [
+        "close_out"
+      ],
+      "tier": 1
+    },
+    {
+      "creator": "nocalls",
+      "persona": "no_calls",
+      "emails": 7,
+      "calls": 0,
+      "done": [
+        "post_live",
+        "trending",
+        "tier_up",
+        "rebook",
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 2
+    },
+    {
+      "creator": "veteran",
+      "persona": "veteran",
+      "emails": 5,
+      "calls": 0,
+      "done": [
+        "tier_up",
+        "post_live",
+        "rebook",
+        "follow_up",
+        "close_out"
+      ],
+      "cancelled": [],
+      "tier": 2
+    }
+  ]
+}

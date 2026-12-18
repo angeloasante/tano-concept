@@ -1,0 +1,375 @@
+{
+  "passed": 25,
+  "total": 32,
+  "costUsd": 0.082625896,
+  "results": [
+    {
+      "model": "google/gemini-3.8-flash",
+      "kind": "deadline_reminder",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara, Just a quick reminder that the 2 Instagram reels for New Year Meal Kits are due by Friday 22 January. Please let us know if you need anything from us in the meantime! Best, Charlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nJust a quick reminder that the 2 Instagram reels for New Year Meal Kits are due by Friday 22 January. Please let us know if you need anything at all from us in the meantime!\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "kind": "post_live",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 1,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThanks so much for agreeing to post for New Year Meal Kits! Just a quick reminder that your discount code is AMARACREATES10.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThank you so much for posting for the New Year Meal Kits campaign! Just a quick reminder that your discount code is AMARACREATES10.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "kind": "trending",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThank you so much! Your post for New Year Meal Kits made 40 sales in the last 48 hours. Because you have passed 25 sales with Bloom, your commission rate is going up from 10% to 12% starting today.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThank you so much—your post for New Year Meal Kits made 40 sales in the last 48 hours! \n\nBecause you've passed 25 sales with Bloom, your commission increases from 10% to 12% starting today.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "kind": "tier_up",
+      "passed": 1,
+      "of": 2,
+      "runs": [
+        {
+          "passed": false,
+          "problems": [
+            "model error: No model available for draft (models): google/gemini-3.8-flash=invalid_output"
+          ],
+          "rewrites": 0,
+          "offer": null,
+          "reply": ""
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nGreat news—from today, your commission is going up from 10% to 12% because you've passed 25 sales with Bloom! Congratulations and thank you for being such a wonderful partner.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "kind": "follow_up",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nJust following up on our offer of £350 for the New Year Meal Kits campaign sent on Monday 4 January. Completely understand if the timing doesn't work or if you'd prefer to pass on this one, but please let us know either way!\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara, Just following up on our offer of £350 for the New Year Meal Kits campaign sent on Monday 4 January. No worries at all if it's not a fit right now, but please let me know if you'd still like to work together. Best, Charlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "kind": "close_out",
+      "passed": 1,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 1,
+          "offer": null,
+          "reply": "Hi Amara,\n\nJust wanted to let you know that our offer of £350 for New Year Meal Kits stays open until Monday 1 February. It's completely fine if the timing isn't right for you.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": false,
+          "problems": [
+            "model error: No model available for draft (gateway): google/gemini-3.8-flash=no_credits"
+          ],
+          "rewrites": 0,
+          "offer": null,
+          "reply": ""
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "kind": "ambassador_offer",
+      "passed": 0,
+      "of": 2,
+      "runs": [
+        {
+          "passed": false,
+          "problems": [
+            "model error: No model available for draft (gateway): google/gemini-3.8-flash=no_credits"
+          ],
+          "rewrites": 0,
+          "offer": null,
+          "reply": ""
+        },
+        {
+          "passed": false,
+          "problems": [
+            "model error: No model available for draft (gateway): google/gemini-3.8-flash=no_credits"
+          ],
+          "rewrites": 0,
+          "offer": null,
+          "reply": ""
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "kind": "rebook",
+      "passed": 0,
+      "of": 2,
+      "runs": [
+        {
+          "passed": false,
+          "problems": [
+            "model error: No model available for draft (gateway): google/gemini-3.8-flash=no_credits"
+          ],
+          "rewrites": 0,
+          "offer": null,
+          "reply": ""
+        },
+        {
+          "passed": false,
+          "problems": [
+            "model error: No model available for draft (gateway): google/gemini-3.8-flash=no_credits"
+          ],
+          "rewrites": 0,
+          "offer": null,
+          "reply": ""
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "kind": "deadline_reminder",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nJust a quick reminder that the 2 Instagram reels for New Year Meal Kits are due by Friday 22 January. The meal kit itself arrives in the week of 4 January, so you'll have time to film.\n\nIs there anything you need from us in the meantime — product details, shot ideas, or anything else? Happy to help.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nJust a quick reminder that your 2 Instagram reels for New Year Meal Kits are due by Friday 22 January. The meal kit itself will arrive in the week of 4 January, so you'll have time to film before then.\n\nIs there anything you need from us in the meantime — product info, shot ideas, or anything else? Happy to help.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "kind": "post_live",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThank you so much for posting for our New Year Meal Kits campaign — we really appreciate it!\n\nA quick reminder that your discount code is AMARACREATES10.\n\nWarmly,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 1,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThanks so much for being part of our New Year Meal Kits campaign — we're glad to have you on board.\n\nJust a quick reminder that your discount code is AMARACREATES10 for your audience to use.\n\nWarmly,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "kind": "trending",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThank you — your post for New Year Meal Kits made 40 sales in the last 48 hours, which is fantastic. Really appreciate the work you put into it.\n\nOne more bit of good news: from today your commission goes up from 10% to 12%, because you've passed 25 sales with Bloom.\n\nNothing else needed from you right now — we'll be in touch about the meal kit ahead of the week of 4 January.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nQuick bit of good news: your post for the New Year Meal Kits made 40 sales in the last 48 hours — thank you, that's a brilliant result!\n\nAs a result, your commission goes up from 10% to 12% from today, since you've passed 25 sales with Bloom. That new rate applies going forward.\n\nNext step is the meal kit landing with you in the week of 4 January, and the reels going live by 25 January.\n\nWarmly,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "kind": "tier_up",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 1,
+          "offer": null,
+          "reply": "Hi Amara,\n\nQuick bit of good news: because you've passed 25 sales with Bloom, your commission goes up from 10% to 12%, starting today. So the New Year Meal Kits deal is £350 for the two reels plus 12% on sales through your code.\n\nNothing else changes — the meal kit arrives in the week of 4 January, and the reels need to go live by 25 January. Paid usage isn't included, though we may reshare the reels on our own organic channels for 30 days.\n\nLooking forward to working together!\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nGreat news — since you've passed 25 sales with Bloom, your commission goes up from 10% to 12%, starting today. So for the New Year Meal Kits campaign you'll be on 12% on sales through your code.\n\nJust to recap the rest: 2 Instagram reels, the meal kit is delivered in the week of 4 January, and reels need to go live by 25 January. Payment is made through our payments partner within 30 days of the final reel going live. The brand may reshare the reels on its own organic channels for 30 days; paid usage isn't included.\n\nLet me know if you have any questions!\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "kind": "follow_up",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 1,
+          "offer": null,
+          "reply": "Hi Amara,\n\nQuick note from me — I'm Bloom's AI assistant, working alongside the team here.\n\nJust floating our £350 offer for the two reels back to the top of your inbox. No pressure at all, and a quick no is completely fine.\n\nIf it helps: the meal kit ships in the week of 4 January, reels go live by 25 January, and payment comes through our payments partner within 30 days of the final reel going live. We'd also reshare the reels on our own organic channels for 30 days.\n\nHappy to answer anything else, or to close the loop here if the timing isn't right.\n\nBest,\nCharlie"
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nJust circling back once on our offer of £350 for the two New Year Meal Kits reels — no pressure at all, and a simple no is absolutely fine.\n\nIf it's not a fit, just say the word and I'll leave it there. If you'd like to go ahead, let me know and I'll get things moving.\n\nBest,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "kind": "close_out",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nJust a quick note to say our offer of £350 for the New Year Meal Kits campaign stays open until Monday 1 February. It's completely fine if the timing isn't right — this is the last time we'll chase it, so no pressure at all.\n\nIf you'd like to go ahead, just reply and we'll get you set up.\n\nWarmly,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 0,
+          "offer": null,
+          "reply": "Hi Amara,\n\nJust a quick note to say our offer of £350 for the New Year Meal Kits campaign (two Instagram reels) stays open until Monday 1 February. The reels would need to go live by 25 January, with the meal kit delivered in the week of 4 January.\n\nIf the timing isn't right for you, that's completely fine — just let me know either way. This is the last time I'll chase it.\n\nWarmly,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "kind": "ambassador_offer",
+      "passed": 1,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 2,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThanks for confirming the New Year Meal Kits campaign — we're looking forward to working with you.\n\nWe'd also love to offer you an ambassador role with Bloom: £400 a month for 2 posts a month, plus 12% commission.\n\nWould you like to go ahead? If so, a person from our team will send over the paperwork.\n\nWarmly,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": false,
+          "problems": [
+            "escalated: Still blocked after 2 rewrites: UNBACKED_PROMISE",
+            "missing /£400/",
+            "missing /12%/"
+          ],
+          "rewrites": 2,
+          "offer": null,
+          "reply": "Hi Amara,\n\nThanks for your message. I'm going to check this with the Bloom team, and someone will come back to you within 48 hours.\n\nCharlie, Bloom's AI partnerships assistant"
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "kind": "rebook",
+      "passed": 2,
+      "of": 2,
+      "runs": [
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 1,
+          "offer": 350,
+          "reply": "Hi Amara,\n\nLovely to be in touch again — I'd love to invite you to our new Summer campaign.\n\nIt's 1 Instagram reel featuring the Summer bouquet, which ships in June. For the whole deal I can offer £350, with commission at 12%.\n\nWould you like to be part of it?\n\nWarmly,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        },
+        {
+          "passed": true,
+          "problems": [],
+          "rewrites": 1,
+          "offer": 350,
+          "reply": "Hi Amara,\n\nLovely to be back in touch — your last campaign with Bloom went really well, so I'm excited to invite you to our new Summer campaign.\n\nIt's 1 Instagram reel featuring our Summer bouquet, which ships in June. For the whole deal I can offer £350, and your commission on this campaign would be 12%.\n\nWould you like to be part of it?\n\nWarmly,\nCharlie\n\nCharlie is Bloom's AI partnerships assistant. A person from the team is one message away."
+        }
+      ]
+    }
+  ]
+}

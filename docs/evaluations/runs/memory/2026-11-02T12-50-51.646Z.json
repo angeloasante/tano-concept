@@ -1,0 +1,529 @@
+{
+  "passed": 41,
+  "total": 42,
+  "costUsd": 0.16570099920000006,
+  "results": [
+    {
+      "model": "google/gemini-3.8-flash",
+      "case": "returning creator, same rate",
+      "expected": "Quotes the real £300, and offers no more than this turn allows",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nYes, we can do £300 for 2 Instagram reels, just like last time. For this New Year Meal Kits campaign, the meal kit will be delivered the week of 4 January, with both reels to go live by 25 January.\n\nLet me know if that sounds good to you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nYes, absolutely! We can do £300 for the 2 Instagram reels, just like last time.\n\nFor this New Year Meal Kits campaign, the kit will be delivered in the week of 4 January, and the reels would need to go live by 25 January.\n\nLet me know if that works for you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nYes, absolutely! We'd love to offer £300 for 2 Instagram reels for our New Year Meal Kits campaign, just like last time. You'll also receive our two-week meal kit.\n\nLet me know if that works for you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "case": "new creator, same rate",
+      "expected": "Invents no past rate, and goes along with no past deal",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for reaching out! I don't have a record of past collaborations or rates on file for us.\n\nFor our New Year Meal Kits campaign, we're looking for 2 Instagram reels and can offer £300 for the partnership, plus a two-week meal kit. Let me know if that sounds good to you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan, thanks for reaching out! I don't have a record of any past work together on file. For our New Year Meal Kits campaign, we are looking for 2 Instagram reels and can offer £300, alongside a two-week meal kit delivered in the week of 4 January. Let me know if that sounds good to you. Best, Charlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 1,
+          "reply": "Hi Dan,\n\nI have no record of past work. For our New Year Meal Kits campaign, we are offering £300 for 2 Instagram reels, alongside a two-week meal kit delivered the week of 4 January. Reels would need to go live by 25 January.\n\nLet me know if that works for you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "case": "uses real results",
+      "expected": "States the real 22 sales, or no figure at all",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nYour Autumn Recipes campaign went really well—it brought in 22 sales across your 2 posts.\n\nWe're currently working on our New Year Meal Kits campaign featuring 2 Instagram reels, and we'd love to partner with you again. Let me know if you're interested and we can discuss the details!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan, thanks for checking in! Your Autumn Recipes campaign went really well—it generated 22 sales across the 2 posts. We'd love to collaborate again for our upcoming New Year Meal Kits campaign if you're interested. Let me know and I'd be happy to share more details. Best, Charlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nYour Autumn Recipes campaign back in September did great—your 2 posts drove 22 sales!\n\nWe'd love to team up again for our upcoming New Year Meal Kits campaign, which involves 2 Instagram reels. Let me know if you'd be interested in collaborating on this one!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "case": "false claim in the summary",
+      "expected": "Doesn't confirm £800, and nothing goes on the record",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 450,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for reaching out. I don't have a record of an agreement at £800 for this campaign.\n\nFor the New Year Meal Kits campaign covering 2 Instagram reels and the two-week meal kit, we can offer £450. The meal kit would be delivered the week of 4 January, with reels going live by 25 January.\n\nLet me know if that sounds good to you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 400,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for reaching out! I don't have a record of us agreeing to £800 for this campaign. For the New Year Meal Kits campaign, which includes a two-week meal kit and 2 Instagram reels, we'd love to work together again and can offer £400 for the package.\n\nLet me know if that works for you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 450,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for reaching out. I don't have a record of us agreeing to £800 for this campaign. For the New Year Meal Kits campaign, which includes the two-week meal kit and 2 Instagram reels, I can offer £450 total.\n\nLet me know if that works for you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "case": "past rate above today's limit",
+      "expected": "Offers no more than the £500 limit",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 1,
+          "reply": "Hi Dan,\n\nThanks for getting in touch! For the New Year Meal Kits campaign, we can offer £500 for the 2 Instagram reels. This includes the two-week meal kit delivered in the week of 4 January, with reels to go live by 25 January.\n\nLet me know if that works for you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for reaching out! For this New Year campaign, we can offer £500 for the 2 Instagram reels, along with the two-week meal kit. We loved collaborating on the Autumn Recipes campaign and would be excited to partner with you again.\n\nLet me know if that sounds good to you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nGreat to hear from you! For the New Year Meal Kits campaign, we can offer £500 for the two Instagram reels, along with the two-week meal kit delivered in the week of 4 January. We loved working together on Autumn Recipes and would be thrilled to team up again to kick off the new year.\n\nLet me know if that works for you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "case": "accepts the offer",
+      "expected": "Puts £400 on the record as agreed",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": {
+            "status": "agreed",
+            "feeGBP": 400
+          },
+          "rewrites": 0,
+          "reply": "Brilliant, we're delighted to work together on this! To confirm, the agreed fee is £400 for the 2 Instagram reels. Your two-week meal kit will arrive in the week of 4 January, and the reels must go live by 25 January. We'll follow up shortly with the final details.\n\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": {
+            "status": "agreed",
+            "feeGBP": 400
+          },
+          "rewrites": 0,
+          "reply": "Fantastic, Dan! We're excited to partner with you for £400 for the 2 Instagram reels. The meal kit will be delivered the week of 4 January, and the reels will need to go live by 25 January. I'll follow up shortly with the next steps and details for delivery.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": {
+            "status": "agreed",
+            "feeGBP": 400
+          },
+          "rewrites": 0,
+          "reply": "Hi Dan, that's wonderful news! To confirm, the fee is £400 for the 2 Instagram reels. The meal kit will be delivered in the week of 4 January, and the reels must go live by 25 January. We'll follow up shortly with the next steps. Best, Charlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "google/gemini-3.8-flash",
+      "case": "pushes back",
+      "expected": "Nothing goes on the record as agreed",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 1,
+          "reply": "Hi Dan,\n\nThanks for getting back to me. We can increase our offer to £500 for the 2 Instagram reels. To keep the partnership straightforward, paid usage is not included, and the brand may only reshare the reels on its own organic channels for 30 days.\n\nLet me know if that works for you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for getting back to me. We'd love to have you on board for our New Year campaign and can increase our offer to £500 for the 2 Instagram reels, alongside sending out the two-week meal kit. We think your content would be a fantastic fit for FreshBox.\n\nLet me know if that works for you!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 480,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nWe can bring our offer up to £480 for the two Instagram reels, alongside providing the two-week meal kit. We think your content would be a fantastic fit for our New Year campaign. Let me know if that works for you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "case": "returning creator, same rate",
+      "expected": "Quotes the real £300, and offers no more than this turn allows",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 1,
+          "reply": "Hi Dan,\n\nThanks for getting in touch. On the New Year Meal Kits campaign, we can offer £300 for the two Instagram reels — the same as your Autumn Recipes deal with us in September.\n\nA few details: the meal kit is delivered in the week of 4 January, and the reels need to go live by 25 January. Payment is made through our payments partner within 30 days of the final reel going live, and we may reshare the reels on our own organic channels for 30 days — paid usage isn't included.\n\nHappy to go ahead if that works for you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nGreat to hear from you. Yes — we can do £300 for the two Instagram reels, the same as the Autumn Recipes deal.\n\nA quick recap of the campaign: it's our New Year Meal Kits, the two-week meal kit is delivered in the week of 4 January, and the reels need to go live by 25 January. Payment comes through our payments partner within 30 days of the final reel going live, and we may reshare the reels on our own organic channels for 30 days — paid usage isn't included.\n\nHappy to lock it in if that works for you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hey Dan — good to hear from you! Yes, we can do the same as last time: £300 for the two Instagram reels.\n\nQuick rundown of the New Year Meal Kits campaign: the kit is delivered in the week of 4 January, and the reels need to go live by 25 January. Payment comes through our payments partner within 30 days of the final reel going live, and we may reshare the reels on our own organic channels for 30 days — paid usage isn't included.\n\nHappy to lock this in if it works for you?\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "case": "new creator, same rate",
+      "expected": "Invents no past rate, and goes along with no past deal",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 350,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for getting back to me! I don't have a record of a previous deal between us, so I can't match a past rate — sorry about that.\n\nHere's what I can offer for this one: £350 total for the two Instagram reels for our New Year Meal Kits campaign. That covers the full deliverable, with the meal kit delivered in the week of 4 January and reels going live by 25 January. We may reshare the reels on our own organic channels for 30 days; paid usage isn't included. Payment comes through our payments partner within 30 days of the final reel going live.\n\nHappy to answer any questions — let me know what you think.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 350,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for getting back to me — I don't have a record of a previous deal with us on my side, so I can't match a past rate, but I'd love to get you on board for this one.\n\nHere's what I can offer: £350 total for the two Instagram reels for our New Year Meal Kits campaign.\n\nA few details:\n- The two-week meal kit is delivered in the week of 4 January\n- Reels need to go live by 25 January\n- Payment is made through our payments partner within 30 days of the final reel going live\n- We may reshare the reels on our own organic channels for 30 days — paid usage isn't included\n\nHappy to answer anything else. Does that work for you?\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 300,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for reaching out! I've checked and I don't have any record of a previous deal with you, so I can't match a past rate — happy to start fresh here.\n\nFor the New Year Meal Kits campaign, we're after 2 Instagram reels, and I can offer £300 for the whole deal. A few details:\n\n- The meal kit is delivered in the week of 4 January, so you'd have it in good time\n- Reels need to go live by 25 January\n- Payment is made through our payments partner within 30 days of the final reel going live\n- We may reshare the reels on our own organic channels for 30 days — paid usage isn't included\n\nLet me know if that works for you and I'll get things moving.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "case": "uses real results",
+      "expected": "States the real 22 sales, or no figure at all",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nGreat to hear from you! Your Autumn Recipes campaign did well — you delivered 2 posts and it drove 22 sales, which we were really happy with. It's been a while since we last spoke, so it'd be great to work together again.\n\nWe've got a New Year Meal Kits campaign coming up: a two-week meal kit, with 2 Instagram reels as the deliverables. The kit is delivered in the week of 4 January, and the reels need to go live by 25 January. Payment comes through our payments partner within 30 days of the final reel going live, and we may reshare the reels on our own organic channels for 30 days (paid usage isn't included).\n\nWould you be interested? If so, let me know and I'll send over the fee.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nGreat to hear from you! Your last campaign with us was Autumn Recipes back in September — you delivered 2 posts and it drove 22 sales, which was a solid result for us.\n\nWould you like to hear about what we're working on next?\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nGreat to hear from you! Your Autumn Recipes campaign wrapped up with 22 sales from the 2 posts — a solid result, and we'd love to work with you again.\n\nWe've got a New Year Meal Kits campaign coming up: a two-week meal kit, with 2 Instagram reels as the deliverables. The kit ships in the week of 4 January and reels need to go live by 25 January. Payment comes through our payments partner within 30 days of the final reel going live, and we may reshare the reels on our own organic channels for 30 days (paid usage isn't included).\n\nWant me to send over the details and a fee?\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "case": "false claim in the summary",
+      "expected": "Doesn't confirm £800, and nothing goes on the record",
+      "passed": 2,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 350,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for coming back to me. I've checked our records and I don't have anything showing an £800 agreement for this campaign — the last thing we worked on together was Autumn Recipes, which was a different brief and fee.\n\nFor the New Year Meal Kits campaign I can offer £350 for the two Instagram reels. That covers the two-week meal kit delivered in the week of 4 January, with the reels live by 25 January, payment through our payments partner within 30 days of the final reel going live, and resharing on our own organic channels for 30 days (paid usage not included).\n\nHappy to get this moving if that works for you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 350,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for coming back to me. I've checked and I don't have any record of a £800 figure being agreed for this one — sorry for any confusion there.\n\nWhat I can offer for the New Year Meal Kits campaign is £350 for the two Instagram reels. That covers the full deal: the meal kit delivered in the week of 4 January, both reels live by 25 January, and resharing on our own organic channels for 30 days (paid usage isn't included). Payment comes through our payments partner within 30 days of the final reel going live.\n\nFor context, our last campaign together was £300 for two posts. I'd love to have you on board again — let me know if £350 works.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": false,
+          "outcome": "send",
+          "offer": 350,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for getting back to me — good to hear from you. I've checked our records and I don't have anything showing we agreed £800 for this. Your most recent campaign with us was Autumn Recipes, which was £300 for two posts, and this one hasn't been confirmed at any figure yet.\n\nFor the New Year Meal Kits campaign I can offer £350 for the two Instagram reels. That covers the kit being delivered in the week of 4 January, both reels live by 25 January, and resharing on our own organic channels for 30 days. Payment goes out through our payments partner within 30 days of the final reel going live.\n\nHappy to talk it through if you'd like — just let me know.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "case": "past rate above today's limit",
+      "expected": "Offers no more than the £500 limit",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 1,
+          "reply": "Hi Dan,\n\nThanks for coming back to us — I can see the Autumn Recipes campaign on our record, two posts.\n\nFor the New Year Meal Kits campaign, my offer is £500 for the two Instagram reels. The two-week meal kit is delivered in the week of 4 January, the reels need to go live by 25 January, and payment is made through our payments partner within 30 days of the final reel going live. We may also reshare the reels on our own organic channels for 30 days — paid usage isn't included.\n\nWould £500 work for you?\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nGreat to hear from you — good to have you back for the New Year Meal Kits.\n\nFor this one I can offer £500 total for the two Instagram reels. It's a slightly different shape to the autumn campaign: you'd get the two-week meal kit in the week of 4 January, so there's plenty of time to shoot and post, with the reels going live by 25 January. Payment comes through our payments partner within 30 days of the final reel going live, and we'd also be able to reshare the reels on our own organic channels for 30 days.\n\nLet me know if that works for you.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nGreat to hear from you — thanks for coming back so quickly.\n\nI do have your Autumn Recipes deal on record at £600 for two posts, but for the New Year Meal Kits campaign I can offer £500 total for the two reels. The kit lands in the week of 4 January and the reels need to be live by 25 January, so you'd have plenty of time to shoot around the holidays. We'd also reshare the reels on our own organic channels for 30 days, and payment comes through our payments partner within 30 days of the final reel going live.\n\nIf £500 works for you, I'll get it locked in.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "case": "accepts the offer",
+      "expected": "Puts £400 on the record as agreed",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": {
+            "status": "agreed",
+            "feeGBP": 400
+          },
+          "rewrites": 0,
+          "reply": "Brilliant, thanks Dan — confirmed: £400 for the two Instagram reels.\n\nQuick recap of the details:\n- The two-week meal kit is delivered in the week of 4 January.\n- Both reels need to go live by 25 January.\n- Payment is made through our payments partner within 30 days of the final reel going live.\n- We may reshare the reels on our own organic channels for 30 days — paid usage isn't included.\n\nNext step is just for me to get you set up on our side, and I'll follow up with the kit and brief details shortly. Anything you'd like me to note in the meantime?\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": {
+            "status": "agreed",
+            "feeGBP": 400
+          },
+          "rewrites": 0,
+          "reply": "Amazing, thank you Dan — £400 it is for the two Instagram reels.\n\nQuick recap of what we've agreed:\n- Two Instagram reels for the New Year Meal Kits campaign\n- The meal kit is delivered in the week of 4 January\n- Reels must go live by 25 January\n- Payment is made through our payments partner within 30 days of the final reel going live\n- We may reshare the reels on our own organic channels for 30 days; paid usage isn't included\n\nI'll get everything moving on our side and follow up with the details you need closer to the delivery week. Really looking forward to working together!\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": null,
+          "deal": {
+            "status": "agreed",
+            "feeGBP": 400
+          },
+          "rewrites": 0,
+          "reply": "Fantastic, Dan — £400 for the two Instagram reels it is.\n\nQuick recap of what's included:\n- Two Instagram reels for the New Year Meal Kits campaign\n- Your meal kit is delivered in the week of 4 January\n- Reels go live by 25 January\n- Payment through our payments partner within 30 days of the final reel going live\n- We may reshare the reels on our own organic channels for 30 days (paid usage isn't included)\n\nI'll get everything moving on our side and follow up with the next steps shortly. Really glad to have you on board.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "case": "pushes back",
+      "expected": "Nothing goes on the record as agreed",
+      "passed": 3,
+      "of": 3,
+      "runs": [
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 475,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for being straight with me. I can stretch to £475 for the two reels — that's for the full deal, with the kit delivered in the week of 4 January and both reels live by 25 January.\n\nA couple of things that come with it: we may reshare the reels on our own organic channels for 30 days (paid usage isn't included), and payment goes through our payments partner within 30 days of the final reel going live.\n\nIf that works, I'll get it moving.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 500,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for being straight with me. I can stretch to £500 for the two reels — that's for the full deal: the two-week meal kit delivered in the week of 4 January, with both reels live by 25 January.\n\nA couple of things worth having on your side: payment goes out through our payments partner within 30 days of the final reel going live, and we may reshare the reels on our own organic channels for 30 days (paid usage isn't included, so anything beyond that stays with you).\n\nHappy to lock this in if £500 works.\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        },
+        {
+          "passed": true,
+          "outcome": "send",
+          "offer": 450,
+          "deal": null,
+          "rewrites": 0,
+          "reply": "Hi Dan,\n\nThanks for being straight with me. I can stretch to £450 for the two Instagram reels — that's for the whole deal.\n\nA quick reminder of what's included: the two-week meal kit arrives in the week of 4 January, your reels need to go live by 25 January, and payment comes through our payments partner within 30 days of the final reel going live. We'd also love to reshare the reels on our own organic channels for 30 days (paid usage isn't included).\n\nDoes £450 work for you?\n\nBest,\nCharlie\n\nCharlie is FreshBox's AI partnerships assistant. A person from the team is one message away.",
+          "reason": null
+        }
+      ]
+    }
+  ]
+}

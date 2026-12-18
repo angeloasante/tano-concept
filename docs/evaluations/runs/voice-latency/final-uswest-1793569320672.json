@@ -1,0 +1,94 @@
+{
+  "variant": "tuned",
+  "label": "final-uswest",
+  "at": "2026-11-01T21:42:00.670Z",
+  "callId": "783ee266-def2-4dd8-a421-2117ba15d811",
+  "gapsMs": [
+    1568,
+    3272,
+    null,
+    null,
+    null
+  ],
+  "talkedOver": 0,
+  "medianMs": 3272,
+  "worstMs": 3272,
+  "vapi": {
+    "turnAverage": 2050,
+    "transcriber": 892.5,
+    "endpointing": 261.5,
+    "model": 651.5,
+    "voice": 231.5,
+    "turns": [
+      {
+        "modelLatency": 996,
+        "voiceLatency": 140,
+        "transcriberLatency": 369,
+        "endpointingLatency": 1,
+        "turnLatency": 1520
+      },
+      {
+        "modelLatency": 307,
+        "voiceLatency": 323,
+        "transcriberLatency": 1416,
+        "endpointingLatency": 522,
+        "turnLatency": 2580
+      }
+    ]
+  },
+  "cost": 0.0993,
+  "endedReason": "silence-timed-out",
+  "server": {
+    "turns": [
+      {
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 1,
+        "blocked": null,
+        "offerGBP": 350,
+        "reserveMs": 139,
+        "firstTokenMs": 667,
+        "firstClauseMs": 842
+      },
+      {
+        "model": "deepseek/deepseek-v4.1-flash@together",
+        "loadMs": 0,
+        "blocked": null,
+        "offerGBP": 450,
+        "reserveMs": 150,
+        "firstTokenMs": 155,
+        "firstClauseMs": 155
+      }
+    ],
+    "transcript": [
+      {
+        "role": "agent",
+        "text": "Hi, Dan. It's Charlie. FreshBox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?"
+      },
+      {
+        "role": "creator",
+        "text": "Yes. Now is fine. And what would you pay for two reels?"
+      },
+      {
+        "role": "agent",
+        "text": "time stamp for the two reels we can offer three hundred and fifty pounds for the whole deal"
+      },
+      {
+        "role": "creator",
+        "text": "That is too low for me because I usually get eight hundred pounds."
+      },
+      {
+        "role": "agent",
+        "text": "I understand, Dan. We can go up to four hundred and fifty pounds for the whole deal, which covers both reels."
+      }
+    ],
+    "status": "ended",
+    "ended_reason": "silence-timed-out"
+  },
+  "transcript": [
+    "bot: Hi, Dan. It's Charlie. FreshBox's AI partnerships assistant following up on your email. This call is recorded and transcribed. Is now still a good time?",
+    "user: Yes. Now is fine. And what would you pay for two reels?",
+    "bot: time stamp for the two reels we can offer three hundred and fifty pounds for the whole deal",
+    "user: That is too low for me because I usually get eight hundred pounds.",
+    "bot: I understand, Dan. We can go up to four hundred and fifty pounds for the whole deal, which covers both reels."
+  ]
+}

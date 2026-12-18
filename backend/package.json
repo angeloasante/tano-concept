@@ -1,0 +1,44 @@
+{
+  "name": "backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env server.ts",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && cp -R db/migrations dist/db/",
+    "start": "node --env-file-if-exists=.env dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:seed-demo": "node --env-file-if-exists=.env --import tsx db/seed-demo.ts",
+    "db:migrate": "node --env-file-if-exists=.env --import tsx db/migrate.ts",
+    "eval": "node --env-file-if-exists=.env --import tsx evals/run.ts",
+    "eval:report": "node --env-file-if-exists=.env --import tsx evals/report.ts",
+    "eval:negotiation": "node --env-file-if-exists=.env --import tsx evals/negotiation.ts",
+    "eval:voice-latency": "node --env-file-if-exists=.env --import tsx evals/voice-latency.ts",
+    "eval:lifecycle": "node --env-file-if-exists=.env --import tsx evals/lifecycle.ts",
+    "eval:memory": "node --env-file-if-exists=.env --import tsx evals/memory.ts",
+    "eval:voice-replay": "node --env-file-if-exists=.env --import tsx evals/voice-replay.ts",
+    "eval:voice-hosts": "node --env-file-if-exists=.env --import tsx evals/voice-hosts.ts",
+    "eval:offer-rules": "node --env-file-if-exists=.env --import tsx evals/offer-rules.ts",
+    "bench:outage": "node --env-file-if-exists=.env --import tsx benchmarks/outage.ts",
+    "bench:lifecycle": "node --env-file-if-exists=.env --import tsx benchmarks/lifecycle.ts",
+    "bench:hosts": "node --env-file-if-exists=.env --import tsx benchmarks/hosts.ts"
+  },
+  "dependencies": {
+    "fastify": "^5.12.7",
+    "mailparser": "^3.14.1",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^24.19.2",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.0.5"
+  }
+}
