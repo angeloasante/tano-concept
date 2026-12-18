@@ -12,7 +12,7 @@ import { receiveInbound, recordEvent } from "../worker/store.js";
 export type DemoDeps = {
   db: Db;
   router: ModelRouter;
-  /** Real addresses a demo creator may use, such as a test mailbox. Anything else gets an in-app address. */
+  /** Real addresses a demo creator may use. "*" allows any. Anything not allowed gets an in-app address. */
   allowedRecipients: readonly string[];
   allowedPrefixes: readonly string[];
   dailyBudgetUsd: number;
@@ -166,7 +166,7 @@ export const demoRoutes =
       if (limit(request, reply, "creator", 10, 3_600_000)) return;
       const body = CreatorBody.parse(request.body);
       if (body.email && !isAllowedRecipient(allowedRecipients, body.email)) {
-        return reply.code(400).send({ error: "Real email only works with the demo's test mailbox. Leave it blank to use the in-app inbox." });
+        return reply.code(400).send({ error: "That address can't receive email from the demo. Leave it blank to use the in-app inbox." });
       }
       if (((await db.query<{ n: number }>("SELECT count(*)::int AS n FROM creators WHERE demo")).rows[0]?.n ?? 0) >= MAX_CREATORS) {
         return reply.code(409).send({ error: "The demo has as many creators as it can hold. Reset it to start again." });

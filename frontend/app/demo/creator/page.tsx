@@ -47,7 +47,7 @@ async function Creators() {
               ))}
             </select>
           </Field>
-          <Field label="Email (optional)" hint="Leave blank to use the in-app inbox. Only the demo's test mailbox can receive real email.">
+          <Field label="Email (optional)" hint="Leave blank to use the in-app inbox only. Add your own address and Charlie also writes to it by real email, and you can reply from there. Use an address you own.">
             <input name="email" type="email" className={INPUT} />
           </Field>
           <button className="rounded-full bg-zinc-900 px-4 py-2 text-sm font-medium text-white">Start as this creator</button>

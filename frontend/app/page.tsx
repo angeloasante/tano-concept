@@ -66,7 +66,7 @@ export default function Home() {
             <h2 className="font-semibold text-zinc-100">What&apos;s real here</h2>
             <p className="mt-3">
               Real models write every reply, through the same guard the email agent uses, and real calls go to numbers you give. Creators you make get an in-app inbox,
-              so nothing is emailed to anyone. Sales and posts are buttons, because there&apos;s no shop to connect to. The brand, creators and figures are made up.
+              and if you add your own email, Charlie&apos;s replies come to it as real email and you can answer from there. Sales and posts are buttons, because there&apos;s no shop to connect to. The brand, creators and figures are made up.
             </p>
             <p className="mt-3">Anyone with this link shares the same demo, with a daily cap on model spend and calls. If it looks busy, Admin has a reset.</p>
           </div>
