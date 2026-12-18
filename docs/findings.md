@@ -206,6 +206,9 @@ Building it found four faults, all caught by tests before they shipped. A trendi
 
 | Found by | Bug | Effect if shipped |
 | --- | --- | --- |
+| Live email | SendComms sends the mailbox's next-page cursor as a number once it holds over 50 messages, and the parser only accepted text | Every mailbox read failed, so no new email was answered |
+| Live email | On a 26-message thread Gemini spent up to 3,900 of its 4,000-token allowance thinking, leaving nothing for the reply | Empty replies, held messages and slow answers on long threads |
+| Live email | A `null` in the draft schema's list of allowed values was rejected by Anthropic | Claude, the last fallback, couldn't draft from 25 November until it was found |
 | Lifecycle test | A trending post was compared with itself, so it could never trend | Stars never hear good news |
 | Lifecycle test | Each follow-up counted as a new offer to chase | A quiet creator chased every week for ever |
 | Lifecycle test | One creator's error stopped planning for all | One bad record silences the agent |
